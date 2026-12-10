@@ -1,0 +1,45 @@
+year	questionNumber	description
+2026	1	Count and rank repeated IDs.
+2026	2	Track positions around a repeating colour sequence.
+2026	3	Find squares among marked points in a grid.
+2026	4	Find a repeating pattern when some positions are unknown.
+2026	5	Apply operations and track reachable values.
+2026	6	Find the centre of a grid from its connection graph.
+2026	7	Resolve coordinates from offsets and midpoints.
+2025	1	Track a dial with modular arithmetic.
+2025	2	Find repeated digit patterns in number ranges.
+2025	3	Choose digits to form the largest number while preserving their order.
+2025	4	Count occupied neighbours and remove accessible cells.
+2025	5	Check IDs against ranges and count their union.
+2025	6	Group arithmetic problems arranged side by side.
+2025	7	Trace how beams split while passing through a grid.
+2025	8	Connect nearby points into circuits and track their components.
+2025	9	Find large rectangles under constraints on their corners and interior.
+2025	10	Choose button presses to reach each machine’s target state.
+2025	11	Count paths through a directed network with required stops.
+2025	12	Fit groups of shapes inside rectangular regions.
+2024	1	Compare two number lists by sorted distance and shared values.
+2024	2	Check whether reports rise or fall in small steps.
+2024	3	Pick enabled multiplication instructions out of corrupted text.
+2024	4	Search a letter grid for words and crossing patterns.
+2024	5	Check page orders against precedence rules and repair invalid orders.
+2024	6	Trace a guard through a grid and look for loops.
+2024	7	Choose operators that make equations reach their targets.
+2024	8	Find grid positions aligned with pairs of matching antennas.
+2024	9	Calculate disk checksums after moving blocks and whole files.
+2024	10	Follow increasing heights across a grid and count trails.
+2024	11	Apply repeated transformations to numbered stones.
+2024	12	Price fences around connected regions using perimeters and sides.
+2024	13	Find integer button presses that reach target coordinates.
+2024	14	Track robots moving on a wrapping grid.
+2024	15	Push boxes through a warehouse and score their final positions.
+2024	16	Find maze routes that account for the cost of turning.
+2024	17	Run a small virtual machine and reason about its output.
+2024	18	Find routes through a grid as new cells become blocked.
+2024	19	Compose patterns from reusable pieces and count the combinations.
+2024	20	Count shortcuts that save time along a racetrack.
+2024	21	Find short input sequences through layers of keypads.
+2024	22	Evolve secret numbers and compare patterns in their price changes.
+2024	23	Find triangles and larger fully connected groups in a network.
+2024	24	Evaluate a logic circuit and identify swapped outputs.
+2024	25	Find compatible pairs of locks and keys from their shapes.
