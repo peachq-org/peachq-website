@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advent of Code in q 2026 | PeachQ</title>
+<meta name="description" content="Browse repositories with Advent of Code solutions in q.">
+<link rel="canonical" href="https://peachq.org/aoc/">
+<link rel="icon" href="../img/aoc-favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="stylesheet" href="../css/styles.css">
+<style>
+/* Seasonal styling for /aoc. */
+.aoc-page .aoc-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: #fff9ee;
+  background-color: #163529;
+  background-image: radial-gradient(circle, #fff9ee85 1px, transparent 2px),
+    radial-gradient(circle, #f8d49b50 1px, transparent 2px),
+    linear-gradient(115deg, #23523e, #10271f);
+  background-position: 0 0, 29px 19px, 0 0;
+  background-size: 67px 49px, 83px 61px, auto;
+  padding: clamp(32px, 5vw, 64px) 0 clamp(24px, 4vw, 48px);
+  border-bottom: 5px solid transparent;
+  border-image: repeating-linear-gradient(130deg, #b83c45 0 12px, #fff4e1 12px 24px) 1;
+}
+.aoc-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 21px;
+  background:
+    radial-gradient(ellipse at 12px 8px, #fff1bc 0 2px, #f6be57 3px 4px, transparent 8px),
+    radial-gradient(ellipse at 40px 13px, #ffd8cf 0 2px, #e96d65 3px 4px, transparent 8px),
+    radial-gradient(ellipse at 68px 8px, #d6ffe0 0 2px, #80cc95 3px 4px, transparent 8px),
+    radial-gradient(ellipse at 96px 13px, #d8eaff 0 2px, #8cb8eb 3px 4px, transparent 8px);
+  background-size: 112px 21px;
+}
+.aoc-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: max(16px, calc((100% - 1120px) / 2));
+  bottom: 0;
+  width: clamp(130px, 22vw, 290px);
+  height: 76%;
+  background: linear-gradient(145deg, #b3dec3, #4a896d);
+  opacity: .24;
+  clip-path: polygon(0 100%, 12% 72%, 8% 72%, 20% 39%, 16% 39%, 27% 12%, 38% 39%,
+    34% 39%, 46% 72%, 42% 72%, 49% 89%, 59% 63%, 55% 63%, 67% 31%, 63% 31%,
+    75% 0, 87% 31%, 83% 31%, 95% 63%, 91% 63%, 100% 100%);
+}
+.aoc-page .aoc-hero h1 {
+  font-size: clamp(1.1rem, 6.4vw, 4.65rem);
+  margin-bottom: 10px;
+  white-space: nowrap;
+}
+.aoc-hero h1 span { color: #ffd1a6; }
+.aoc-page .aoc-hero p { color: #f0dfc7; margin-bottom: 0; }
+.aoc-hero p a { color: inherit; text-decoration: underline; }
+.aoc-scoreboard, .aoc-featured { padding-block: 28px; }
+.aoc-featured + .aoc-scoreboard { padding-top: 0; }
+.aoc-solutions { padding-block: 0 56px; }
+.aoc-table-scroll { overflow-x: auto; }
+.aoc-page table { width: 100%; border-collapse: collapse; background: var(--surface); }
+.aoc-page th, .aoc-page td {
+  border-bottom: 1px solid var(--line);
+  padding: 10px clamp(6px, 2vw, 16px);
+  text-align: left;
+  vertical-align: top;
+}
+.aoc-page th:first-child { white-space: nowrap; }
+.aoc-page thead { background: var(--surface-solid); }
+.aoc-solutions h3 { margin-top: 32px; }
+.aoc-solution-links { display: flex; gap: 12px; white-space: nowrap; }
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="../"><img class="logo" src="../img/peachq-logo.svg" alt=""><span>Peach<span style="color:var(--peach-strong)">Q</span></span></a>
+    <button class="mobile-menu" type="button" data-mobile-menu aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav class="nav-links" id="siteNav" aria-label="Main navigation">
+      <a href="../repl" class="nav-cta">Try Live</a>
+      <a href="../download">Download</a>
+      <a href="../docs/">Docs</a>
+      <a href="../compatibility">Compatibility</a>
+      <a href="../news/">News</a>
+      <a href="../migration">Migration</a>
+      <a href="../about">About</a>
+      <a href="https://github.com/peachq-org/peachq" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme"></button>
+    </nav>
+  </div>
+</header>
+<main class="aoc-page">
+<section class="page-hero aoc-hero"><div class="container">
+  <h1>Advent of Code <span>in q</span> 2026</h1>
+  <p>Pick a puzzle below and try it in the <a href="../repl">PeachQ REPL</a>. When you’re done, run a linked solution to see how another q programmer approached it.</p>
+</div></section>
+<section class="container aoc-featured" aria-labelledby="aoc-featured">
+<h2 id="aoc-featured">One puzzle, three ways in q</h2>
+<p>Compare three ways to parse the coloured-cube draws in <a href="#aoc-2023-2">2023 Day 2</a>.</p>
+<ul>
+@@FEATURED@@
+</ul>
+</section>
+<section class="container aoc-scoreboard" aria-labelledby="aoc-scoreboard">
+<h2 id="aoc-scoreboard">Scoreboard</h2>
+<p>Counts are distinct days with published q solutions. A blank means the count is unavailable.</p>
+@@SCOREBOARD@@
+</section>
+<section class="container aoc-solutions" aria-labelledby="aoc-solutions">
+<h2 id="aoc-solutions">Solutions by year</h2>
+<p>Bundled snapshot <time datetime="@@REFRESHED@@">@@REFRESHED@@</time>. Select <span aria-hidden="true">▶</span> to run a solution in the PeachQ REPL.</p>
+@@SOLUTIONS@@
+</section>
+</main>
+<script src="../script.js"></script>
+</body>
+</html>

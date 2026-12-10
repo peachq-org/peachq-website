@@ -1,0 +1,125 @@
+.aoc2026.d1: {
+    x: "J"$trim each "\n" vs x;
+    x: count each  group x;
+    x: key[x] @ iasc value x;
+    (prd -3#x), prd 3#x
+ };
+
+
+.aoc2026.d2.t1: {
+    x: "r", x;
+    wp: "roygbv";
+    pairs: wp cross wp;
+    wp: wp!til count wp;
+    pairs: pairs ! {?[x>0;x;x+6]} -1 * (-)./:wp pairs;
+    sum pairs (-1_x),' (1_x)
+ };
+
+
+.aoc2026.d2.t2: {
+    x: "r", x;
+    wp: "roygbv";
+    pairs: wp cross wp;
+    wp: wp!til count wp;
+    pairs: pairs! {?[x>0;x;x+6]} -1 * (-)./:wp pairs;
+    x: count each group x;
+    k: key x;
+    k: raze 1#'{[p;k]
+        if[1=count k;:k];
+        ks: (1#k) cross (1_k);
+        ks: ks#p;
+        prefix: 1_first where ks=max ks;
+        prefix, (1_k) except prefix
+    }[pairs] scan k;
+    k: (-1_k),'(1_k);
+    sum (pairs k), 6 * sum x - 1
+ };
+
+
+.aoc2026.d3.t1: {
+    x: "#"=trim each "\n" vs x;
+    p: {x cross y}'[where each x;til count x];
+    p: p where 0<count each p;
+    up: `#raze p;
+    `long$sum raze {[up;line]
+         pts: line cross line;
+         pts: pts where 0<pts[;2] - pts[;0];
+         pts: {d: x[2]-x[0]; 2 cut x + (0;d;0;d)} each pts;
+         all each pts in up
+     }[up] each p
+ };
+
+
+.aoc2026.d3.t2: {
+    x: "#"=trim each "\n" vs x;
+    p: raze {x cross y}'[where each x;til count x];
+    p: `u#100*p;
+    s: sum {[p;x]
+        a: x 0;
+        c: x 1;
+        if[a~c;:0b];
+        v: c - a;
+        v2: (neg v 1;v 0);
+        o: a + 0.5*v;
+        // b and d are integers, because p is multiplied by 100
+        b: `long$o + 0.5*v2;
+        d: `long$o - 0.5*v2;
+        all (b;d) in p
+    }[p] each (enlist each p) cross (enlist each p);
+    `long$s%4
+ };
+
+
+.aoc2026.d4.t1: {
+    x: trim each "\n" vs x;
+    x: {1+first where
+        {[x;c] all 2>count each {x except "?"} each distinct each flip {[c;x] x,(c-count x)#"?"}[c]
+            each c cut x}[x] each 1+til count x} each x;
+    sum x
+ };
+
+
+.aoc2026.d4.t2: {
+    x: raze trim each "\n" vs x;
+    c: 1;
+    run: 1b;
+    while[run;
+          run: not {[c;x] all 2>count each {x except "?"} each distinct each flip {[c;x] x,(c-count x)#"?"}[c] each c cut x}[c;x];
+          c+: run];
+    c
+ };
+
+
+.aoc2026.d5.runCmd: {[cap;x;cmd]
+    res: 0N;
+    if[cmd~"equal"; res: x];
+    if[cmd~"bksp"; res: x div 10];
+    if[cmd~"oct"; res: $[x=0;0;"J"$raze string 8 vs x]];
+    if["*" = first cmd; res: x * "J"$1_cmd];
+    if["/" = first cmd; res: x div "J"$1_cmd];
+    if[cmd like "*->*"; cmd: "->" vs cmd; res: "J"$ssr[string x;cmd 0;cmd 1]];
+    if[null res; res: (10 * x) + "J"$cmd];
+    $[res>cap;x;res]
+ };
+
+
+.aoc2026.d5.t1: {
+    x: -1_'1_'" " vs x;
+    x: x, enlist "equal";
+    n: distinct .aoc2026.d5.runCmd[`long$1e9;0] each x;
+    n: distinct .aoc2026.d5.runCmd[`long$1e9] ./: n cross enlist each x;
+    n: distinct .aoc2026.d5.runCmd[`long$1e9] ./: n cross enlist each x;
+    sum asc n
+ };
+
+
+.aoc2026.d5.t2: {
+    x: -1_'1_'" " vs x;
+    x: x, enlist "equal";
+    n: enlist 0;
+    nn: distinct .aoc2026.d5.runCmd[9999;0] each x;
+    while[sum[nn] > sum[n]; n: nn; nn: distinct .aoc2026.d5.runCmd[9999] ./: n cross enlist each x];
+    sum asc n
+ };
+
+
