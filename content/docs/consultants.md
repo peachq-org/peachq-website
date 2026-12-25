@@ -18,6 +18,7 @@ or use the [contact page](/contact).
 |---|---|---|
 | [Caspian One](https://www.caspianone.com/expertise/data-analytics) | Consultants and managed teams for trading, data and analytics at financial institutions, including building kdb+ analytics teams | Bournemouth, UK; Poland, North America and Asia |
 | [Data Intellect](https://dataintellect.com/solutions/our-services/time-series-data-and-kdb/) | kdb+ and q time-series engineering for capital markets; maintainers of the open-source TorQ framework | Belfast, Jersey City, Hong Kong, Singapore |
+| [DefconQ](https://www.defconq.tech) | Your Gateway to the Q Ecosystem | London, Worldwide |
 | [ExeQution Analytics](https://exequtionanalytics.com/our-services/#kx-consultancy) | Custom analytics platforms for trading desks and quant teams, written in q and integrated with kdb+ | London, Sydney |
 | [First Derivative](https://firstderivative.com/kx-services/), an EPAM company | KX services within a capital markets consulting, data and technology practice | EMEA, Americas, APAC |
 | [Q Partners](https://www.qpartners.ai/) | kdb+ and q strategy, architecture, engineering and optimisation for investment banks, exchanges and hedge funds | London, delivering globally |
